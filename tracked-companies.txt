@@ -153,3 +153,19 @@ Xiaomi
 YouTube
 Zoom
 KHIPU
+Volkswagen
+Bosch
+ADT
+Chamberlain Group
+Siemens
+Kia
+Brunswick
+Hisense
+WPP
+Warner Music Group
+FOSS Backstage
+GITEX
+IFA
+COMPUTEX
+LEAP
+NeurIPS
