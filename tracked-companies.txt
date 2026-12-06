@@ -169,3 +169,13 @@ IFA
 COMPUTEX
 LEAP
 NeurIPS
+Agility Robotics
+Take-Two Interactive
+FOSSASIA
+Everything Open
+PyCon Namibia
+Tropical on Rails
+Eclipse Foundation
+GDC
+Nextcloud
+SCaLE

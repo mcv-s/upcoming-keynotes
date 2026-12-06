@@ -47,6 +47,25 @@ LAST-MODIFIED:20261117T193810Z
 SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
+UID:agility-ces-lit-2027@upcoming-keynotes
+SUMMARY:CES · Leaders in Technology keynote
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+DESCRIPTION:A conversation about humanoid robotics and physical AI.\nInvita
+ tion-only dinner\; time and venue room not announced.\nAttendance: In pers
+ on\nInvitation-only in-person dinner. A live online option has not been co
+ nfirmed.\nAll-day placeholder: keynote time pending.\nOfficial source: htt
+ ps://www.ces.tech/press-releases/agility-ceo-peggy-johnson-to-keynote-ces-
+ 2027-leaders-in-technology-dinner
+LOCATION:Las Vegas\, Nevada
+URL:https://www.ces.tech/press-releases/agility-ceo-peggy-johnson-to-keynot
+ e-ces-2027-leaders-in-technology-dinner
+STATUS:CONFIRMED
+DTSTAMP:20261206T142353Z
+LAST-MODIFIED:20261206T142353Z
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
 UID:agntcon-europe-2027@upcoming-keynotes
 SUMMARY:AGNTCon + MCPCon Europe
 DTSTART;VALUE=DATE:20270915
@@ -81,6 +100,78 @@ LAST-MODIFIED:20261117T193810Z
 SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
+UID:agntsummit-nairobi-2027@upcoming-keynotes
+SUMMARY:AGNTSummit · Nairobi
+DTSTART;VALUE=DATE:20271117
+DTEND;VALUE=DATE:20271119
+DESCRIPTION:Conference dates announced\; individual keynote schedule pendin
+ g.\nConference placeholder only\; no individual keynote time or speaker in
+ ferred.\nAttendance: In person\nPhysical venue confirmed\; a live online a
+ ttendance option has not been verified.\nConference dates\; see the event 
+ for individual keynote times.\nOfficial source: https://events.linuxfounda
+ tion.org/agntsummit-nairobi/
+LOCATION:Nairobi\, Kenya
+URL:https://events.linuxfoundation.org/agntsummit-nairobi/
+STATUS:CONFIRMED
+DTSTAMP:20261206T142353Z
+LAST-MODIFIED:20261206T142353Z
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:agntsummit-nyc-2027@upcoming-keynotes
+SUMMARY:AGNTSummit · New York
+DTSTART;VALUE=DATE:20271101
+DTEND;VALUE=DATE:20271103
+DESCRIPTION:Conference dates announced\; individual keynote schedule pendin
+ g.\nConference placeholder only\; no individual keynote time or speaker in
+ ferred.\nAttendance: In person\nPhysical venue confirmed\; a live online a
+ ttendance option has not been verified.\nConference dates\; see the event 
+ for individual keynote times.\nOfficial source: https://events.linuxfounda
+ tion.org/agntsummit-new-york-city/
+LOCATION:New York City
+URL:https://events.linuxfoundation.org/agntsummit-new-york-city/
+STATUS:CONFIRMED
+DTSTAMP:20261206T142353Z
+LAST-MODIFIED:20261206T142353Z
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:agntsummit-sydney-2027@upcoming-keynotes
+SUMMARY:AGNTSummit · Sydney
+DTSTART;VALUE=DATE:20270616
+DTEND;VALUE=DATE:20270618
+DESCRIPTION:Conference dates announced\; individual keynote schedule pendin
+ g.\nConference placeholder only\; no individual keynote time or speaker in
+ ferred.\nAttendance: In person\nPhysical venue confirmed\; a live online a
+ ttendance option has not been verified.\nConference dates\; see the event 
+ for individual keynote times.\nOfficial source: https://events.linuxfounda
+ tion.org/agntsummit-sydney/
+LOCATION:Sydney\, Australia
+URL:https://events.linuxfoundation.org/agntsummit-sydney/
+STATUS:CONFIRMED
+DTSTAMP:20261206T142353Z
+LAST-MODIFIED:20261206T142353Z
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:alibaba-qoder-devcon-singapore-2027@upcoming-keynotes
+SUMMARY:Qoder DevCon · Singapore
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+DESCRIPTION:Alibaba Cloud’s Qoder debut\, main forum and developer launch
+  presentations.\n08:30 is registration and expo access\, not a confirmed k
+ eynote start.\nAttendance: In person\nPhysical venue and registration conf
+ irmed\; live online attendance unverified.\nConference dates\; see the eve
+ nt for individual keynote times.\nOfficial source: https://luma.com/omw0f9
+ 35
+LOCATION:Marina Bay Sands\, Singapore
+URL:https://luma.com/omw0f935
+STATUS:CONFIRMED
+DTSTAMP:20261206T142353Z
+LAST-MODIFIED:20261206T142353Z
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
 UID:amazon-accelerate-2027@upcoming-keynotes
 SUMMARY:Amazon Accelerate
 DTSTART;VALUE=DATE:20270921
@@ -106,16 +197,18 @@ DTEND;VALUE=DATE:20271021
 DESCRIPTION:Conference dates announced\; individual keynote times pending.\
  nThe direct page returned 403\, but the indexed official announcement and 
  FAQ explicitly confirm October 19–20\, 2027 and Seattle Convention Cente
- r. Individual keynote schedule pending.\nAttendance: In person\nOrganizer 
- describes 2027 as in person only\; post-event recordings are not live virt
- ual attendance.\nConference dates\; see the event for individual keynote t
- imes.\nOfficial source: https://business.amazon.com/en/events/reshape
+ r. Individual keynote schedule pending. December 6 recheck: full primary p
+ rogram remains inaccessible\; prior checked date retained.\nAttendance: In
+  person\nOrganizer describes 2027 as in person only\; post-event recording
+ s are not live virtual attendance.\nConference dates\; see the event for i
+ ndividual keynote times.\nOfficial source: https://business.amazon.com/en/
+ events/reshape
 LOCATION:Seattle\, Washington
 URL:https://business.amazon.com/en/events/reshape
 STATUS:CONFIRMED
-DTSTAMP:20261123T005511Z
-LAST-MODIFIED:20261123T005511Z
-SEQUENCE:0
+DTSTAMP:20261206T142645Z
+LAST-MODIFIED:20261206T142645Z
+SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:anthropic-london-science-mainstage-2026@upcoming-keynotes
@@ -151,6 +244,22 @@ URL:https://blog.arduino.cc/2026/11/17/arduino-is-heading-to-maker-faire-sh
 STATUS:CONFIRMED
 DTSTAMP:20261123T005511Z
 LAST-MODIFIED:20261123T005511Z
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:asus-rog-ces-2027@upcoming-keynotes
+SUMMARY:CES · ROG online launch
+DTSTART:20270106T030000Z
+DESCRIPTION:ROG previews its latest gaming hardware.\nThe online launch is 
+ distinct from the CES showroom opening hours.\nAttendance: Online\nOrganiz
+ er explicitly identifies an online launch on its official streaming channe
+ ls.\nEnd time not announced.\nOfficial source: https://rog.asus.com/event/
+ ces/
+LOCATION:Online
+URL:https://rog.asus.com/event/ces/
+STATUS:CONFIRMED
+DTSTAMP:20261206T142353Z
+LAST-MODIFIED:20261206T142353Z
 SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
@@ -311,6 +420,24 @@ LAST-MODIFIED:20261117T193810Z
 SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
+UID:canva-create-keynote-2027@upcoming-keynotes
+SUMMARY:Canva Create · Keynote
+DTSTART;VALUE=DATE:20270422
+DTEND;VALUE=DATE:20270423
+DESCRIPTION:Canva’s annual creative product keynote.\nKeynote time and 20
+ 27 speaker lineup pending\; last year’s replay is not the current speake
+ r announcement.\nAttendance: In person and online\nOrganizer explicitly of
+ fers in-person attendance and online keynote viewing.\nAll-day placeholder
+ : keynote time pending.\nOfficial source: https://www.canva.com/canva-crea
+ te/
+LOCATION:SoFi Stadium / YouTube Theater\, Los Angeles + online
+URL:https://www.canva.com/canva-create/
+STATUS:CONFIRMED
+DTSTAMP:20261206T142353Z
+LAST-MODIFIED:20261206T142353Z
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
 UID:ces-adt-press-2027@upcoming-keynotes
 SUMMARY:CES · Press conference
 DTSTART;VALUE=DATE:20270105
@@ -440,19 +567,20 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:ces-lg-press-2027@upcoming-keynotes
-SUMMARY:CES · Press conference
-DTSTART;VALUE=DATE:20270105
-DTEND;VALUE=DATE:20270106
-DESCRIPTION:CES product announcements.\nPublished local slot 08:00–08:45\
- ; guide does not label its timezone. Calendar remains date-only.\nAttendan
- ce: In person\nCredentialed media only.\nAll-day placeholder: keynote time
-  pending.\nOfficial source: https://www.ces.tech/media-guides/media-days/
-LOCATION:Las Vegas
-URL:https://www.ces.tech/media-guides/media-days/
+SUMMARY:CES · LG World Premiere
+DTSTART:20270105T160000Z
+DTEND:20270105T164500Z
+DESCRIPTION:LG presents physical AI and its bipedal CLOiD robot.\nLG explic
+ itly confirms 8 AM PST. The CES Media Days guide supplies the 8–8:45 AM 
+ slot.\nAttendance: In person and online\nLG confirms the physical press co
+ nference and a worldwide livestream on its website\, YouTube and X.\nOffic
+ ial source: https://lgcorp.com/media/release/30854
+LOCATION:Mandalay Bay Convention Center\, Las Vegas
+URL:https://lgcorp.com/media/release/30854
 STATUS:CONFIRMED
-DTSTAMP:20261123T005511Z
-LAST-MODIFIED:20261123T005511Z
-SEQUENCE:0
+DTSTAMP:20261206T142353Z
+LAST-MODIFIED:20261206T142353Z
+SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:ces-siemens-press-2027@upcoming-keynotes
@@ -562,6 +690,24 @@ LAST-MODIFIED:20261123T005511Z
 SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
+UID:confidential-computing-2027@upcoming-keynotes
+SUMMARY:Confidential Computing Summit
+DTSTART;VALUE=DATE:20270419
+DTEND;VALUE=DATE:20270421
+DESCRIPTION:Conference dates announced\; individual keynote schedule pendin
+ g.\nConference placeholder only\; no individual keynote time or speaker in
+ ferred.\nAttendance: In person\nPhysical venue confirmed\; a live online a
+ ttendance option has not been verified.\nConference dates\; see the event 
+ for individual keynote times.\nOfficial source: https://events.linuxfounda
+ tion.org/confidential-computing-summit/
+LOCATION:San Francisco\, California
+URL:https://events.linuxfoundation.org/confidential-computing-summit/
+STATUS:CONFIRMED
+DTSTAMP:20261206T142353Z
+LAST-MODIFIED:20261206T142353Z
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
 UID:databricks-summit-2027@upcoming-keynotes
 SUMMARY:Data + AI Summit
 DTSTART;VALUE=DATE:20270621
@@ -649,6 +795,60 @@ URL:https://www.dell.com/en-us/learn/events/lp/dell-technologies-world/over
 STATUS:CONFIRMED
 DTSTAMP:20261117T193810Z
 LAST-MODIFIED:20261117T193810Z
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:elastic-on-london-2027@upcoming-keynotes
+SUMMARY:Elastic{ON} · London
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270226
+DESCRIPTION:Keynotes and technical sessions on search\, observability\, sec
+ urity and AI.\nOfficial tour dates confirmed\; individual keynote hours an
+ d city-specific speaker lineup pending.\nAttendance: In person\nPhysical v
+ enue confirmed\; a live online attendance option has not been verified.\nC
+ onference dates\; see the event for individual keynote times.\nOfficial so
+ urce: https://www.elastic.co/events/elasticon/london
+LOCATION:London
+URL:https://www.elastic.co/events/elasticon/london
+STATUS:CONFIRMED
+DTSTAMP:20261206T142353Z
+LAST-MODIFIED:20261206T142353Z
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:elastic-on-singapore-2027@upcoming-keynotes
+SUMMARY:Elastic{ON} · Singapore
+DTSTART;VALUE=DATE:20270323
+DTEND;VALUE=DATE:20270324
+DESCRIPTION:Keynotes and technical sessions on search\, observability\, sec
+ urity and AI.\nOfficial tour dates confirmed\; individual keynote hours an
+ d city-specific speaker lineup pending.\nAttendance: In person\nPhysical v
+ enue confirmed\; a live online attendance option has not been verified.\nC
+ onference dates\; see the event for individual keynote times.\nOfficial so
+ urce: https://www.elastic.co/events/elasticon/singapore
+LOCATION:Singapore
+URL:https://www.elastic.co/events/elasticon/singapore
+STATUS:CONFIRMED
+DTSTAMP:20261206T142353Z
+LAST-MODIFIED:20261206T142353Z
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:elastic-on-washington-dc-2027@upcoming-keynotes
+SUMMARY:Elastic{ON} · Washington\, DC
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270310
+DESCRIPTION:Keynotes and technical sessions on search\, observability\, sec
+ urity and AI.\nOfficial tour dates confirmed\; individual keynote hours an
+ d city-specific speaker lineup pending.\nAttendance: In person\nPhysical v
+ enue confirmed\; a live online attendance option has not been verified.\nC
+ onference dates\; see the event for individual keynote times.\nOfficial so
+ urce: https://www.elastic.co/events/elasticon
+LOCATION:Washington\, DC
+URL:https://www.elastic.co/events/elasticon
+STATUS:CONFIRMED
+DTSTAMP:20261206T142353Z
+LAST-MODIFIED:20261206T142353Z
 SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
@@ -792,6 +992,23 @@ LAST-MODIFIED:20261123T005511Z
 SEQUENCE:2
 END:VEVENT
 BEGIN:VEVENT
+UID:everything-open-2027@upcoming-keynotes
+SUMMARY:Everything Open
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270123
+DESCRIPTION:Grassroots Linux and open technology keynotes.\nAnnounced keyno
+ te speakers\; individual days and times not yet assigned here.\nAttendance
+ : In person\nPhysical venue confirmed\; a live online attendance option ha
+ s not been verified.\nConference dates\; see the event for individual keyn
+ ote times.\nOfficial source: https://2027.everythingopen.au/
+LOCATION:Meanjin / Brisbane\, Australia
+URL:https://2027.everythingopen.au/
+STATUS:CONFIRMED
+DTSTAMP:20261206T142353Z
+LAST-MODIFIED:20261206T142353Z
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
 UID:figma-config-2027@upcoming-keynotes
 SUMMARY:Config 2027
 DTSTART;VALUE=DATE:20270525
@@ -845,6 +1062,42 @@ LAST-MODIFIED:20261123T005511Z
 SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
+UID:fossasia-summit-2027@upcoming-keynotes
+SUMMARY:FOSSASIA Summit
+DTSTART;VALUE=DATE:20270308
+DTEND;VALUE=DATE:20270310
+DESCRIPTION:Open technology keynotes\, developer tracks and workshops.\nMai
+ n conference March 8–9\; March 7 is Community Day. Individual keynote sl
+ ots pending.\nAttendance: In person\nPhysical venue confirmed\; a live onl
+ ine attendance option has not been verified.\nConference dates\; see the e
+ vent for individual keynote times.\nOfficial source: https://eventyay.com/
+ fossasia/summit2027/
+LOCATION:Bangkok\, Thailand
+URL:https://eventyay.com/fossasia/summit2027/
+STATUS:CONFIRMED
+DTSTAMP:20261206T142353Z
+LAST-MODIFIED:20261206T142353Z
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:gdc-2027@upcoming-keynotes
+SUMMARY:GDC Festival of Gaming
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270305
+DESCRIPTION:Game developer conference\; individual keynote lineup pending.\
+ nCurrent organizer FAQ and Speaker Lounge specify March 1–4\, supersedin
+ g older March 1–5 materials. Do not reuse the 2026 keynote speaker.\nAtt
+ endance: In person\nPhysical venue confirmed\; a live online attendance op
+ tion has not been verified.\nConference dates\; see the event for individu
+ al keynote times.\nOfficial source: https://gdconf.com/faq/
+LOCATION:Moscone Center\, San Francisco
+URL:https://gdconf.com/faq/
+STATUS:CONFIRMED
+DTSTAMP:20261206T142353Z
+LAST-MODIFIED:20261206T142353Z
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
 UID:gitex-2026@upcoming-keynotes
 SUMMARY:GITEX GLOBAL 2026
 DTSTART;VALUE=DATE:20261207
@@ -860,6 +1113,24 @@ URL:https://www.gitex.com/plan-your-visit-2026
 STATUS:CONFIRMED
 DTSTAMP:20261123T005511Z
 LAST-MODIFIED:20261123T005511Z
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:github-copilot-day-2026@upcoming-keynotes
+SUMMARY:Copilot Day · Product announcements
+DTSTART:20261215T160000Z
+DTEND:20261215T190000Z
+DESCRIPTION:Product announcements\, demonstrations and live coding for GitH
+ ub Copilot.\nTimes cover the announced broadcast\, including demonstration
+ s\, rather than a separately timed keynote segment.\nAttendance: Online\nG
+ itHub lists an online broadcast\; Microsoft Reactor explicitly labels it a
+  livestream with UTC hours.\nOfficial source: https://developer.microsoft.
+ com/en-us/reactor/events/27853/
+LOCATION:Online
+URL:https://github.com/events/github-copilot-day/2026-12
+STATUS:CONFIRMED
+DTSTAMP:20261206T142353Z
+LAST-MODIFIED:20261206T142353Z
 SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
@@ -1003,6 +1274,24 @@ LAST-MODIFIED:20261117T193810Z
 SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
+UID:intel-ces-2027@upcoming-keynotes
+SUMMARY:CES · Intel Global Flagship keynote
+DTSTART:20270105T230000Z
+DESCRIPTION:Intel presents its silicon\, systems and agentic AI roadmap.\nK
+ eynote begins at 3 PM PT. The announced 3–5:30 PM event includes a recep
+ tion\, so a keynote end time is not inferred.\nAttendance: In person and o
+ nline\nInvite-only venue attendance and an explicit public livestream at I
+ ntel.com/CES.\nEnd time not announced.\nOfficial source: https://www.intel
+ .com/content/www/us/en/newsroom/news/corporate/ces-2027-media-alert.html
+LOCATION:Delfino Ballroom\, The Venetian\, Las Vegas
+URL:https://www.intel.com/content/www/us/en/newsroom/news/corporate/ces-202
+ 7-media-alert.html
+STATUS:CONFIRMED
+DTSTAMP:20261206T142353Z
+LAST-MODIFIED:20261206T142353Z
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
 UID:jetbrains-kotlinconf-2027@upcoming-keynotes
 SUMMARY:KotlinConf 2027
 DTSTART;VALUE=DATE:20270421
@@ -1104,13 +1393,13 @@ DESCRIPTION:Conference dates announced\; individual keynote times pending.\
   speakers remain pending\; prior-edition programs are not reused.\nAttenda
  nce: In person\nIn-person attendance confirmed\; live online access unveri
  fied.\nConference dates\; see the event for individual keynote times.\nOff
- icial source: https://onegiantleap.com/visit/plan-your-visit-to-saudi
+ icial source: https://onegiantleap.com/
 LOCATION:Malham\, Saudi Arabia
 URL:https://onegiantleap.com/visit/plan-your-visit-to-saudi
 STATUS:CONFIRMED
-DTSTAMP:20261123T005511Z
-LAST-MODIFIED:20261123T005511Z
-SEQUENCE:0
+DTSTAMP:20261206T142645Z
+LAST-MODIFIED:20261206T142645Z
+SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:lenovo-ces-2027@upcoming-keynotes
@@ -1128,6 +1417,24 @@ STATUS:CONFIRMED
 DTSTAMP:20261117T193810Z
 LAST-MODIFIED:20261117T193810Z
 SEQUENCE:1
+END:VEVENT
+BEGIN:VEVENT
+UID:lf-energy-europe-2027@upcoming-keynotes
+SUMMARY:LF Energy Summit Europe
+DTSTART;VALUE=DATE:20270929
+DTEND;VALUE=DATE:20271001
+DESCRIPTION:Conference dates announced\; individual keynote schedule pendin
+ g.\nConference placeholder only\; no individual keynote time or speaker in
+ ferred.\nAttendance: In person\nPhysical venue confirmed\; a live online a
+ ttendance option has not been verified.\nConference dates\; see the event 
+ for individual keynote times.\nOfficial source: https://events.linuxfounda
+ tion.org/lfenergysummit-europe-2027/
+LOCATION:Amsterdam\, Netherlands
+URL:https://events.linuxfoundation.org/lfenergysummit-europe-2027/
+STATUS:CONFIRMED
+DTSTAMP:20261206T142353Z
+LAST-MODIFIED:20261206T142353Z
+SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:mwc-barcelona-2027@upcoming-keynotes
@@ -1353,6 +1660,24 @@ LAST-MODIFIED:20261123T005511Z
 SEQUENCE:2
 END:VEVENT
 BEGIN:VEVENT
+UID:ocx-2027@upcoming-keynotes
+SUMMARY:Open Community Experience
+DTSTART;VALUE=DATE:20270413
+DTEND;VALUE=DATE:20270416
+DESCRIPTION:Open source developer conference with keynotes and technical se
+ ssions.\nOrganizer explicitly confirms keynote programming\; 2027 agenda n
+ ot yet published.\nAttendance: In person\nPhysical venue confirmed\; a liv
+ e online attendance option has not been verified.\nConference dates\; see 
+ the event for individual keynote times.\nOfficial source: https://ocxconf.
+ org/agenda/
+LOCATION:Brussels\, Belgium
+URL:https://www.ocxconf.org/
+STATUS:CONFIRMED
+DTSTAMP:20261206T142353Z
+LAST-MODIFIED:20261206T142353Z
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
 UID:okta-oktane-2027@upcoming-keynotes
 SUMMARY:Oktane 2027
 DTSTART;VALUE=DATE:20270928
@@ -1367,6 +1692,169 @@ URL:https://www.okta.com/oktane/
 STATUS:CONFIRMED
 DTSTAMP:20261117T193810Z
 LAST-MODIFIED:20261117T193810Z
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:one-japan-2026@upcoming-keynotes
+SUMMARY:ONE Summit Japan
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261212
+DESCRIPTION:Conference with individually listed main-stage keynotes.\nPubli
+ shed individual keynotes are listed separately.\nAttendance: In person\nPh
+ ysical venue confirmed\; a live online attendance option has not been veri
+ fied.\nConference dates\; see the event for individual keynote times.\nOff
+ icial source: https://events.linuxfoundation.org/open-networking-edge-summ
+ it-japan/
+LOCATION:Tokyo\, Japan
+URL:https://events.linuxfoundation.org/open-networking-edge-summit-japan/
+STATUS:CONFIRMED
+DTSTAMP:20261206T142353Z
+LAST-MODIFIED:20261206T142353Z
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:one-japan-edge-ai-2026@upcoming-keynotes
+SUMMARY:ONE Japan · Edge AI with LF Edge
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+DESCRIPTION:Published ONE Summit Japan keynote.\nLocal program hour publish
+ ed\; explicit time-zone confirmation pending. Date-only calendar placehold
+ er.\nAttendance: In person\nPhysical venue confirmed\; a live online atten
+ dance option has not been verified.\nAll-day placeholder: keynote time pen
+ ding.\nOfficial source: https://events.linuxfoundation.org/open-networking
+ -edge-summit-japan/
+LOCATION:Main Hall A+B\, Tokyo\, Japan
+URL:https://events.linuxfoundation.org/open-networking-edge-summit-japan/
+STATUS:CONFIRMED
+DTSTAMP:20261206T142353Z
+LAST-MODIFIED:20261206T142353Z
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:one-japan-macklin-2026@upcoming-keynotes
+SUMMARY:ONE Japan · Future G
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+DESCRIPTION:Published ONE Summit Japan keynote.\nLocal program hour publish
+ ed\; explicit time-zone confirmation pending. Date-only calendar placehold
+ er.\nAttendance: In person\nPhysical venue confirmed\; a live online atten
+ dance option has not been verified.\nAll-day placeholder: keynote time pen
+ ding.\nOfficial source: https://events.linuxfoundation.org/open-networking
+ -edge-summit-japan/
+LOCATION:Main Hall A+B\, Tokyo\, Japan
+URL:https://events.linuxfoundation.org/open-networking-edge-summit-japan/
+STATUS:CONFIRMED
+DTSTAMP:20261206T142353Z
+LAST-MODIFIED:20261206T142353Z
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:one-japan-moma-2026@upcoming-keynotes
+SUMMARY:ONE Japan · MoMA: Models and agents
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+DESCRIPTION:Published ONE Summit Japan keynote.\nLocal program hour publish
+ ed\; explicit time-zone confirmation pending. Date-only calendar placehold
+ er. Speaker contribution is pre-recorded\, not evidence of live online att
+ endance.\nAttendance: In person\nPhysical venue confirmed\; a live online 
+ attendance option has not been verified.\nAll-day placeholder: keynote tim
+ e pending.\nOfficial source: https://events.linuxfoundation.org/open-netwo
+ rking-edge-summit-japan/
+LOCATION:Main Hall A+B\, Tokyo\, Japan
+URL:https://events.linuxfoundation.org/open-networking-edge-summit-japan/
+STATUS:CONFIRMED
+DTSTAMP:20261206T142353Z
+LAST-MODIFIED:20261206T142353Z
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:one-japan-operator-qa-2026@upcoming-keynotes
+SUMMARY:ONE Japan · Operator executive Q&A
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+DESCRIPTION:Published ONE Summit Japan keynote.\nLocal program hour publish
+ ed\; explicit time-zone confirmation pending. Date-only calendar placehold
+ er.\nAttendance: In person\nPhysical venue confirmed\; a live online atten
+ dance option has not been verified.\nAll-day placeholder: keynote time pen
+ ding.\nOfficial source: https://events.linuxfoundation.org/open-networking
+ -edge-summit-japan/
+LOCATION:Main Hall A+B\, Tokyo\, Japan
+URL:https://events.linuxfoundation.org/open-networking-edge-summit-japan/
+STATUS:CONFIRMED
+DTSTAMP:20261206T142353Z
+LAST-MODIFIED:20261206T142353Z
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:one-japan-standards-panel-2026@upcoming-keynotes
+SUMMARY:ONE Japan · Standards\, open source & AI coding
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+DESCRIPTION:Published ONE Summit Japan keynote.\nLocal program hour publish
+ ed\; explicit time-zone confirmation pending. Date-only calendar placehold
+ er.\nAttendance: In person\nPhysical venue confirmed\; a live online atten
+ dance option has not been verified.\nAll-day placeholder: keynote time pen
+ ding.\nOfficial source: https://events.linuxfoundation.org/open-networking
+ -edge-summit-japan/
+LOCATION:Main Hall A+B\, Tokyo\, Japan
+URL:https://events.linuxfoundation.org/open-networking-edge-summit-japan/
+STATUS:CONFIRMED
+DTSTAMP:20261206T142353Z
+LAST-MODIFIED:20261206T142353Z
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:open-nexus-china-2027@upcoming-keynotes
+SUMMARY:Open Nexus China
+DTSTART;VALUE=DATE:20270512
+DTEND;VALUE=DATE:20270514
+DESCRIPTION:Joint open source and AI conference\; individual keynote agenda
+  pending.\nDates corroborated by the Linux Foundation 2027 calendar.\nAtte
+ ndance: In person\nPhysical venue confirmed\; a live online attendance opt
+ ion has not been verified.\nConference dates\; see the event for individua
+ l keynote times.\nOfficial source: https://events.linuxfoundation.org/abou
+ t/calendar/
+LOCATION:Shanghai\, China
+URL:https://www.lfopensource.cn/open-nexus-china/
+STATUS:CONFIRMED
+DTSTAMP:20261206T142353Z
+LAST-MODIFIED:20261206T142353Z
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:open-nexus-india-2027@upcoming-keynotes
+SUMMARY:Open Nexus India
+DTSTART;VALUE=DATE:20270909
+DTEND;VALUE=DATE:20270911
+DESCRIPTION:Conference dates announced\; individual keynote schedule pendin
+ g.\nConference placeholder only\; no individual keynote time or speaker in
+ ferred.\nAttendance: In person\nPhysical venue confirmed\; a live online a
+ ttendance option has not been verified.\nConference dates\; see the event 
+ for individual keynote times.\nOfficial source: https://events.linuxfounda
+ tion.org/open-nexus-india/
+LOCATION:Bengaluru\, India
+URL:https://events.linuxfoundation.org/open-nexus-india/
+STATUS:CONFIRMED
+DTSTAMP:20261206T142353Z
+LAST-MODIFIED:20261206T142353Z
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:opensearch-europe-2027@upcoming-keynotes
+SUMMARY:OpenSearchCon Europe
+DTSTART;VALUE=DATE:20270407
+DTEND;VALUE=DATE:20270409
+DESCRIPTION:Conference dates announced\; individual keynote schedule pendin
+ g.\nConference placeholder only\; no individual keynote time or speaker in
+ ferred.\nAttendance: In person\nPhysical venue confirmed\; a live online a
+ ttendance option has not been verified.\nConference dates\; see the event 
+ for individual keynote times.\nOfficial source: https://events.linuxfounda
+ tion.org/opensearchcon-europe/
+LOCATION:Berlin\, Germany
+URL:https://events.linuxfoundation.org/opensearchcon-europe/
+STATUS:CONFIRMED
+DTSTAMP:20261206T142353Z
+LAST-MODIFIED:20261206T142353Z
 SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
@@ -1542,6 +2030,42 @@ LAST-MODIFIED:20261117T193810Z
 SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
+UID:osff-london-2027@upcoming-keynotes
+SUMMARY:Open Source in Finance Forum · London
+DTSTART;VALUE=DATE:20270629
+DTEND;VALUE=DATE:20270630
+DESCRIPTION:Conference dates announced\; individual keynote schedule pendin
+ g.\nConference placeholder only\; no individual keynote time or speaker in
+ ferred.\nAttendance: In person\nPhysical venue confirmed\; a live online a
+ ttendance option has not been verified.\nConference dates\; see the event 
+ for individual keynote times.\nOfficial source: https://events.linuxfounda
+ tion.org/open-source-finance-forum-london/
+LOCATION:London\, United Kingdom
+URL:https://events.linuxfoundation.org/open-source-finance-forum-london/
+STATUS:CONFIRMED
+DTSTAMP:20261206T142353Z
+LAST-MODIFIED:20261206T142353Z
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:osff-toronto-2027@upcoming-keynotes
+SUMMARY:Open Source in Finance Forum · Toronto
+DTSTART;VALUE=DATE:20270408
+DTEND;VALUE=DATE:20270409
+DESCRIPTION:Conference dates announced\; individual keynote schedule pendin
+ g.\nConference placeholder only\; no individual keynote time or speaker in
+ ferred.\nAttendance: In person\nPhysical venue confirmed\; a live online a
+ ttendance option has not been verified.\nConference dates\; see the event 
+ for individual keynote times.\nOfficial source: https://events.linuxfounda
+ tion.org/open-source-finance-forum-toronto/
+LOCATION:Toronto\, Canada
+URL:https://events.linuxfoundation.org/open-source-finance-forum-toronto/
+STATUS:CONFIRMED
+DTSTAMP:20261206T142353Z
+LAST-MODIFIED:20261206T142353Z
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
 UID:oss-europe-2027@upcoming-keynotes
 SUMMARY:Open Source Summit Europe
 DTSTART;VALUE=DATE:20270920
@@ -1580,6 +2104,24 @@ LAST-MODIFIED:20261123T005511Z
 SEQUENCE:2
 END:VEVENT
 BEGIN:VEVENT
+UID:oss-japan-2027@upcoming-keynotes
+SUMMARY:Open Source Summit Japan
+DTSTART;VALUE=DATE:20271206
+DTEND;VALUE=DATE:20271209
+DESCRIPTION:Conference dates announced\; individual keynote schedule pendin
+ g.\nConference placeholder only\; no individual keynote time or speaker in
+ ferred.\nAttendance: In person\nPhysical venue confirmed\; a live online a
+ ttendance option has not been verified.\nConference dates\; see the event 
+ for individual keynote times.\nOfficial source: https://events.linuxfounda
+ tion.org/open-source-summit-japan-2027/
+LOCATION:Tokyo\, Japan
+URL:https://events.linuxfoundation.org/open-source-summit-japan-2027/
+STATUS:CONFIRMED
+DTSTAMP:20261206T142353Z
+LAST-MODIFIED:20261206T142353Z
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
 UID:oss-japan-cauchy-2026@upcoming-keynotes
 SUMMARY:OSS Japan · Dan Cauchy keynote
 DTSTART;VALUE=DATE:20261207
@@ -1593,6 +2135,24 @@ URL:https://events.linuxfoundation.org/open-source-summit-japan/
 STATUS:CONFIRMED
 DTSTAMP:20261123T005511Z
 LAST-MODIFIED:20261123T005511Z
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:oss-japan-coding-agents-2026@upcoming-keynotes
+SUMMARY:OSS Japan · Coding agents & Google
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+DESCRIPTION:Published Open Source Summit Japan keynote.\nOrganizer publishe
+ s local program hours\; current-program time-zone confirmation is still pe
+ nding. Calendar remains date-only.\nAttendance: In person\nPhysical venue 
+ confirmed\; a live online attendance option has not been verified.\nAll-da
+ y placeholder: keynote time pending.\nOfficial source: https://events.linu
+ xfoundation.org/open-source-summit-japan/
+LOCATION:Main Hall (5F)\, Tokyo\, Japan
+URL:https://events.linuxfoundation.org/open-source-summit-japan/
+STATUS:CONFIRMED
+DTSTAMP:20261206T142353Z
+LAST-MODIFIED:20261206T142353Z
 SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
@@ -1616,15 +2176,34 @@ UID:oss-japan-energy-grid-2026@upcoming-keynotes
 SUMMARY:OSS Japan · Open source & the energy grid
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
-DESCRIPTION:Published keynote.\nLocal time published\; zone confirmation pe
- nding. Detailed Sched page unavailable.\nAttendance: In person\nIn person.
- \nAll-day placeholder: keynote time pending.\nOfficial source: https://eve
- nts.linuxfoundation.org/open-source-summit-japan/
+DESCRIPTION:Published keynote.\nUpdated local program hour\; current-progra
+ m time-zone confirmation remains pending. Detailed Sched page could not be
+  read. Calendar remains date-only.\nAttendance: In person\nIn person.\nAll
+ -day placeholder: keynote time pending.\nOfficial source: https://events.l
+ inuxfoundation.org/open-source-summit-japan/
 LOCATION:Tokyo\, Japan
 URL:https://events.linuxfoundation.org/open-source-summit-japan/
 STATUS:CONFIRMED
-DTSTAMP:20261123T005511Z
-LAST-MODIFIED:20261123T005511Z
+DTSTAMP:20261206T142353Z
+LAST-MODIFIED:20261206T142353Z
+SEQUENCE:1
+END:VEVENT
+BEGIN:VEVENT
+UID:oss-japan-finos-2026@upcoming-keynotes
+SUMMARY:OSS Japan · Compliance at the speed of AI
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+DESCRIPTION:Published Open Source Summit Japan keynote.\nOrganizer publishe
+ s local program hours\; current-program time-zone confirmation is still pe
+ nding. Calendar remains date-only.\nAttendance: In person\nPhysical venue 
+ confirmed\; a live online attendance option has not been verified.\nAll-da
+ y placeholder: keynote time pending.\nOfficial source: https://events.linu
+ xfoundation.org/open-source-summit-japan/
+LOCATION:Main Hall (5F)\, Tokyo\, Japan
+URL:https://events.linuxfoundation.org/open-source-summit-japan/
+STATUS:CONFIRMED
+DTSTAMP:20261206T142353Z
+LAST-MODIFIED:20261206T142353Z
 SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
@@ -1632,15 +2211,88 @@ UID:oss-japan-grzegorzewska-2026@upcoming-keynotes
 SUMMARY:OSS Japan · Paula Grzegorzewska keynote
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
-DESCRIPTION:Published keynote.\nLocal time published\; zone confirmation pe
- nding. Detailed Sched page unavailable.\nAttendance: In person\nIn person.
- \nAll-day placeholder: keynote time pending.\nOfficial source: https://eve
- nts.linuxfoundation.org/open-source-summit-japan/
+DESCRIPTION:Published keynote.\nUpdated local program hour\; current-progra
+ m time-zone confirmation remains pending. Detailed Sched page could not be
+  read. Calendar remains date-only.\nAttendance: In person\nIn person.\nAll
+ -day placeholder: keynote time pending.\nOfficial source: https://events.l
+ inuxfoundation.org/open-source-summit-japan/
 LOCATION:Tokyo\, Japan
 URL:https://events.linuxfoundation.org/open-source-summit-japan/
 STATUS:CONFIRMED
-DTSTAMP:20261123T005511Z
-LAST-MODIFIED:20261123T005511Z
+DTSTAMP:20261206T142353Z
+LAST-MODIFIED:20261206T142353Z
+SEQUENCE:1
+END:VEVENT
+BEGIN:VEVENT
+UID:oss-japan-honda-2026@upcoming-keynotes
+SUMMARY:OSS Japan · Building software-defined vehicles
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+DESCRIPTION:Published Open Source Summit Japan keynote.\nOrganizer publishe
+ s local program hours\; current-program time-zone confirmation is still pe
+ nding. Calendar remains date-only.\nAttendance: In person\nPhysical venue 
+ confirmed\; a live online attendance option has not been verified.\nAll-da
+ y placeholder: keynote time pending.\nOfficial source: https://events.linu
+ xfoundation.org/open-source-summit-japan/
+LOCATION:Main Hall (5F)\, Tokyo\, Japan
+URL:https://events.linuxfoundation.org/open-source-summit-japan/
+STATUS:CONFIRMED
+DTSTAMP:20261206T142353Z
+LAST-MODIFIED:20261206T142353Z
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:oss-japan-infrastructure-2026@upcoming-keynotes
+SUMMARY:OSS Japan · Infrastructure for the AI era
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+DESCRIPTION:Published Open Source Summit Japan keynote.\nOrganizer publishe
+ s local program hours\; current-program time-zone confirmation is still pe
+ nding. Calendar remains date-only.\nAttendance: In person\nPhysical venue 
+ confirmed\; a live online attendance option has not been verified.\nAll-da
+ y placeholder: keynote time pending.\nOfficial source: https://events.linu
+ xfoundation.org/open-source-summit-japan/
+LOCATION:Main Hall (5F)\, Tokyo\, Japan
+URL:https://events.linuxfoundation.org/open-source-summit-japan/
+STATUS:CONFIRMED
+DTSTAMP:20261206T142353Z
+LAST-MODIFIED:20261206T142353Z
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:oss-japan-kernel-2026@upcoming-keynotes
+SUMMARY:OSS Japan · Linux kernel keynote
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+DESCRIPTION:Published Open Source Summit Japan keynote.\nOrganizer publishe
+ s local program hours\; current-program time-zone confirmation is still pe
+ nding. Calendar remains date-only.\nAttendance: In person\nPhysical venue 
+ confirmed\; a live online attendance option has not been verified.\nAll-da
+ y placeholder: keynote time pending.\nOfficial source: https://events.linu
+ xfoundation.org/open-source-summit-japan/
+LOCATION:Main Hall (5F)\, Tokyo\, Japan
+URL:https://events.linuxfoundation.org/open-source-summit-japan/
+STATUS:CONFIRMED
+DTSTAMP:20261206T142353Z
+LAST-MODIFIED:20261206T142353Z
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:oss-japan-mozilla-2026@upcoming-keynotes
+SUMMARY:OSS Japan · Where choice is real\, open source wins
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+DESCRIPTION:Published Open Source Summit Japan keynote.\nOrganizer publishe
+ s local program hours\; current-program time-zone confirmation is still pe
+ nding. Calendar remains date-only.\nAttendance: In person\nPhysical venue 
+ confirmed\; a live online attendance option has not been verified.\nAll-da
+ y placeholder: keynote time pending.\nOfficial source: https://events.linu
+ xfoundation.org/open-source-summit-japan/
+LOCATION:Main Hall (5F)\, Tokyo\, Japan
+URL:https://events.linuxfoundation.org/open-source-summit-japan/
+STATUS:CONFIRMED
+DTSTAMP:20261206T142353Z
+LAST-MODIFIED:20261206T142353Z
 SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
@@ -1705,6 +2357,24 @@ URL:https://events.linuxfoundation.org/open-source-summit-japan/
 STATUS:CONFIRMED
 DTSTAMP:20261123T005511Z
 LAST-MODIFIED:20261123T005511Z
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:oss-korea-2027@upcoming-keynotes
+SUMMARY:Open Source Summit Korea
+DTSTART;VALUE=DATE:20271014
+DTEND;VALUE=DATE:20271016
+DESCRIPTION:Conference dates announced\; individual keynote schedule pendin
+ g.\nConference placeholder only\; no individual keynote time or speaker in
+ ferred.\nAttendance: In person\nPhysical venue confirmed\; a live online a
+ ttendance option has not been verified.\nConference dates\; see the event 
+ for individual keynote times.\nOfficial source: https://events.linuxfounda
+ tion.org/open-source-summit-korea/
+LOCATION:Seoul\, South Korea
+URL:https://events.linuxfoundation.org/open-source-summit-korea/
+STATUS:CONFIRMED
+DTSTAMP:20261206T142353Z
+LAST-MODIFIED:20261206T142353Z
 SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
@@ -1961,6 +2631,24 @@ LAST-MODIFIED:20261117T193810Z
 SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
+UID:pycon-namibia-2027@upcoming-keynotes
+SUMMARY:PyCon Namibia · Main conference
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270305
+DESCRIPTION:Python\, software and technology keynotes.\nMain conference Mar
+ ch 3–4\; school and workshop activities run earlier in the February 26
+ –March 4 festival.\nAttendance: In person\nPhysical venue confirmed\; a 
+ live online attendance option has not been verified.\nConference dates\; s
+ ee the event for individual keynote times.\nOfficial source: https://na.py
+ con.org/2027/
+LOCATION:NIPAM\, Windhoek\, Namibia
+URL:https://na.pycon.org/2027/
+STATUS:CONFIRMED
+DTSTAMP:20261206T142353Z
+LAST-MODIFIED:20261206T142353Z
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
 UID:pycon-us-2027@upcoming-keynotes
 SUMMARY:PyCon US · Main conference
 DTSTART;VALUE=DATE:20270514
@@ -1994,6 +2682,109 @@ URL:https://events.linuxfoundation.org/pytorch-conference-2027/
 STATUS:CONFIRMED
 DTSTAMP:20261117T193810Z
 LAST-MODIFIED:20261117T193810Z
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:pytorch-day-japan-2026@upcoming-keynotes
+SUMMARY:PyTorch Day Japan
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+DESCRIPTION:Conference with individually listed main-stage keynotes.\nPubli
+ shed individual keynotes are listed separately.\nAttendance: In person\nPh
+ ysical venue confirmed\; a live online attendance option has not been veri
+ fied.\nConference dates\; see the event for individual keynote times.\nOff
+ icial source: https://events.linuxfoundation.org/pytorch-day-japan/
+LOCATION:Tokyo\, Japan
+URL:https://events.linuxfoundation.org/pytorch-day-japan/
+STATUS:CONFIRMED
+DTSTAMP:20261206T142353Z
+LAST-MODIFIED:20261206T142353Z
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:pytorch-europe-2027@upcoming-keynotes
+SUMMARY:PyTorch Conference Europe
+DTSTART;VALUE=DATE:20270408
+DTEND;VALUE=DATE:20270410
+DESCRIPTION:Conference dates announced\; individual keynote schedule pendin
+ g.\nConference placeholder only\; no individual keynote time or speaker in
+ ferred.\nAttendance: In person\nPhysical venue confirmed\; a live online a
+ ttendance option has not been verified.\nConference dates\; see the event 
+ for individual keynote times.\nOfficial source: https://events.linuxfounda
+ tion.org/pytorch-conference-europe/
+LOCATION:Amsterdam\, Netherlands
+URL:https://events.linuxfoundation.org/pytorch-conference-europe/
+STATUS:CONFIRMED
+DTSTAMP:20261206T142353Z
+LAST-MODIFIED:20261206T142353Z
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:pytorch-japan-executorch-2026@upcoming-keynotes
+SUMMARY:PyTorch Japan · On-device AI with ExecuTorch
+DTSTART:20261210T015000Z
+DTEND:20261210T021000Z
+DESCRIPTION:Published PyTorch Day Japan main-stage session.\nCurrent progra
+ m explicitly labels all times Japan Time (JST).\nAttendance: In person\nPh
+ ysical venue confirmed\; a live online attendance option has not been veri
+ fied.\nOfficial source: https://events.linuxfoundation.org/pytorch-day-jap
+ an/
+LOCATION:2F Hall\, Tokyo\, Japan
+URL:https://events.linuxfoundation.org/pytorch-day-japan/
+STATUS:CONFIRMED
+DTSTAMP:20261206T142353Z
+LAST-MODIFIED:20261206T142353Z
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:pytorch-japan-open-source-2026@upcoming-keynotes
+SUMMARY:PyTorch Japan · AI is not a zero-sum game
+DTSTART:20261210T013000Z
+DTEND:20261210T015000Z
+DESCRIPTION:Published PyTorch Day Japan main-stage session.\nCurrent progra
+ m explicitly labels all times Japan Time (JST).\nAttendance: In person\nPh
+ ysical venue confirmed\; a live online attendance option has not been veri
+ fied.\nOfficial source: https://events.linuxfoundation.org/pytorch-day-jap
+ an/
+LOCATION:2F Hall\, Tokyo\, Japan
+URL:https://events.linuxfoundation.org/pytorch-day-japan/
+STATUS:CONFIRMED
+DTSTAMP:20261206T142353Z
+LAST-MODIFIED:20261206T142353Z
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:pytorch-japan-spyre-2026@upcoming-keynotes
+SUMMARY:PyTorch Japan · Spyre and PyTorch
+DTSTART:20261210T011000Z
+DTEND:20261210T013000Z
+DESCRIPTION:Published PyTorch Day Japan main-stage session.\nCurrent progra
+ m explicitly labels all times Japan Time (JST).\nAttendance: In person\nPh
+ ysical venue confirmed\; a live online attendance option has not been veri
+ fied.\nOfficial source: https://events.linuxfoundation.org/pytorch-day-jap
+ an/
+LOCATION:2F Hall\, Tokyo\, Japan
+URL:https://events.linuxfoundation.org/pytorch-day-japan/
+STATUS:CONFIRMED
+DTSTAMP:20261206T142353Z
+LAST-MODIFIED:20261206T142353Z
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:pytorch-japan-welcome-2026@upcoming-keynotes
+SUMMARY:PyTorch Japan · Opening remarks
+DTSTART:20261210T010000Z
+DTEND:20261210T011000Z
+DESCRIPTION:Published PyTorch Day Japan main-stage session.\nCurrent progra
+ m explicitly labels all times Japan Time (JST).\nAttendance: In person\nPh
+ ysical venue confirmed\; a live online attendance option has not been veri
+ fied.\nOfficial source: https://events.linuxfoundation.org/pytorch-day-jap
+ an/
+LOCATION:2F Hall\, Tokyo\, Japan
+URL:https://events.linuxfoundation.org/pytorch-day-japan/
+STATUS:CONFIRMED
+DTSTAMP:20261206T142353Z
+LAST-MODIFIED:20261206T142353Z
 SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
@@ -2066,6 +2857,40 @@ LAST-MODIFIED:20261123T005511Z
 SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
+UID:salesforce-connections-2027@upcoming-keynotes
+SUMMARY:Connections
+DTSTART;VALUE=DATE:20270519
+DTEND;VALUE=DATE:20270521
+DESCRIPTION:Marketing technology and customer experience conference.\nConfe
+ rence dates only\; specific keynote slots pending.\nAttendance: In person 
+ and online\nOfficial directory lists Chicago and Salesforce+.\nConference 
+ dates\; see the event for individual keynote times.\nOfficial source: http
+ s://www.salesforce.com/events/
+LOCATION:Chicago + Salesforce+
+URL:https://www.salesforce.com/events/
+STATUS:CONFIRMED
+DTSTAMP:20261206T142353Z
+LAST-MODIFIED:20261206T142353Z
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:salesforce-dreamforce-2027@upcoming-keynotes
+SUMMARY:Dreamforce
+DTSTART;VALUE=DATE:20270921
+DTEND;VALUE=DATE:20270924
+DESCRIPTION:Enterprise AI\, customer technology and main-stage announcement
+ s.\nAttendance: In person and online\nFAQ confirms San Francisco attendanc
+ e and an exclusive Salesforce+ broadcast.\nConference dates\; see the even
+ t for individual keynote times.\nOfficial source: https://www.salesforce.c
+ om/dreamforce/faq/
+LOCATION:Moscone Center\, San Francisco + Salesforce+
+URL:https://www.salesforce.com/dreamforce/faq/
+STATUS:CONFIRMED
+DTSTAMP:20261206T142353Z
+LAST-MODIFIED:20261206T142353Z
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
 UID:salesforce-nyc-keynote-2026@upcoming-keynotes
 SUMMARY:World Tour New York · Main keynote
 DTSTART:20261203T150000Z
@@ -2120,6 +2945,71 @@ LAST-MODIFIED:20261117T193810Z
 SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
+UID:samsung-first-look-2027@upcoming-keynotes
+SUMMARY:CES · The First Look
+DTSTART:20270105T030000Z
+DESCRIPTION:Samsung introduces its Device eXperience vision and new product
+ s.\nAttendance: In person and online\nPhysical press conference and explic
+ it livestream on Samsung Newsroom\, YouTube and Samsung TV Plus.\nEnd time
+  not announced.\nOfficial source: https://news.samsung.com/ca/samsung-elec
+ tronics-to-unveil-wide-range-of-new-products-for-2027-at-the-first-look
+LOCATION:Wynn and Encore\, Las Vegas
+URL:https://news.samsung.com/ca/samsung-electronics-to-unveil-wide-range-of
+ -new-products-for-2027-at-the-first-look
+STATUS:CONFIRMED
+DTSTAMP:20261206T142353Z
+LAST-MODIFIED:20261206T142353Z
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:sap-sapphire-barcelona-2027@upcoming-keynotes
+SUMMARY:SAP Sapphire · Barcelona
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270604
+DESCRIPTION:Conference dates confirmed\; individual keynote agenda pending.
+ \nAttendance: In person\nBarcelona dates confirmed\; no separate live virt
+ ual option verified.\nConference dates\; see the event for individual keyn
+ ote times.\nOfficial source: https://www.sap.com/events.html
+LOCATION:Barcelona\, Spain
+URL:https://www.sap.com/events.html
+STATUS:CONFIRMED
+DTSTAMP:20261206T142353Z
+LAST-MODIFIED:20261206T142353Z
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:sap-sapphire-orlando-2027@upcoming-keynotes
+SUMMARY:SAP Sapphire · Orlando
+DTSTART;VALUE=DATE:20270524
+DTEND;VALUE=DATE:20270527
+DESCRIPTION:Conference dates confirmed\; individual keynote agenda pending.
+ \nAttendance: In person and online\nIn-person May 24–26\; virtual progra
+ mming May 25–26.\nConference dates\; see the event for individual keynot
+ e times.\nOfficial source: https://www.sap.com/events.html
+LOCATION:Orlando\, Florida + online
+URL:https://www.sap.com/events.html
+STATUS:CONFIRMED
+DTSTAMP:20261206T142353Z
+LAST-MODIFIED:20261206T142353Z
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:sap-teched-2027@upcoming-keynotes
+SUMMARY:SAP TechEd
+DTSTART;VALUE=DATE:20271005
+DTEND;VALUE=DATE:20271008
+DESCRIPTION:Conference dates confirmed\; individual keynote agenda pending.
+ \nAttendance: In person and online\nIn-person October 5–7\; virtual prog
+ ramming October 6–7.\nConference dates\; see the event for individual ke
+ ynote times.\nOfficial source: https://www.sap.com/events.html
+LOCATION:Las Vegas\, Nevada + online
+URL:https://www.sap.com/events.html
+STATUS:CONFIRMED
+DTSTAMP:20261206T142353Z
+LAST-MODIFIED:20261206T142353Z
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
 UID:servicenow-knowledge-2027@upcoming-keynotes
 SUMMARY:Knowledge 2027
 DTSTART;VALUE=DATE:20270504
@@ -2136,6 +3026,23 @@ STATUS:CONFIRMED
 DTSTAMP:20261117T193810Z
 LAST-MODIFIED:20261117T193810Z
 SEQUENCE:1
+END:VEVENT
+BEGIN:VEVENT
+UID:shopify-nrf-keynote-2027@upcoming-keynotes
+SUMMARY:NRF · Harley Finkelstein keynote
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+DESCRIPTION:Commerce\, growth and the next generation of brands.\nShopify p
+ ublishes 3:45 PM without a time-zone label. No UTC timestamp inferred.\nAt
+ tendance: In person\nPhysical venue confirmed\; a live online attendance o
+ ption has not been verified.\nAll-day placeholder: keynote time pending.\n
+ Official source: https://www.shopify.com/event/nrf2027
+LOCATION:NRF\, New York City
+URL:https://www.shopify.com/event/nrf2027
+STATUS:CONFIRMED
+DTSTAMP:20261206T142353Z
+LAST-MODIFIED:20261206T142353Z
+SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:slush-2026@upcoming-keynotes
@@ -2183,17 +3090,20 @@ DESCRIPTION:The future of connected mobility\, following the CTA State of t
  he Industry Address.\nThe CES keynote directory lists an 8:30 AM opening b
  lock on January 6\; the release says Antonio Filosa follows the CTA State 
  of the Industry address within that block. His separate speaking start rem
- ains unconfirmed.\nAttendance: In person\nIn-person attendance confirmed. 
- A live online option has not been verified.\nAll-day placeholder: keynote 
- time pending.\nOfficial source: https://www.ces.tech/press-releases/stella
- ntis-to-bring-human-centered-mobility-vision-to-ces-2027-keynote
+ ains unconfirmed. Recheck December 6: the primary release was unavailable 
+ and Filosa is absent from the current keynote directory. Prior announced d
+ ate retained\; cancellation has not been confirmed.\nAttendance: In person
+ \nIn-person attendance confirmed. A live online option has not been verifi
+ ed.\nAll-day placeholder: keynote time pending.\nOfficial source: https://
+ www.ces.tech/press-releases/stellantis-to-bring-human-centered-mobility-vi
+ sion-to-ces-2027-keynote
 LOCATION:Las Vegas
 URL:https://www.ces.tech/press-releases/stellantis-to-bring-human-centered-
  mobility-vision-to-ces-2027-keynote
 STATUS:CONFIRMED
-DTSTAMP:20261123T005511Z
-LAST-MODIFIED:20261123T005511Z
-SEQUENCE:2
+DTSTAMP:20261206T142645Z
+LAST-MODIFIED:20261206T142645Z
+SEQUENCE:3
 END:VEVENT
 BEGIN:VEVENT
 UID:stripe-developer-2027@upcoming-keynotes
@@ -2287,6 +3197,45 @@ LAST-MODIFIED:20261117T193810Z
 SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
+UID:take-two-ces-2027@upcoming-keynotes
+SUMMARY:CES · C Space gaming keynote
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+DESCRIPTION:Interactive entertainment\, creative technology and immersive w
+ orlds.\nOrganizer publishes 10 AM local without an explicit time-zone labe
+ l\; calendar remains date-only.\nAttendance: In person\nPhysical venue con
+ firmed\; a live online attendance option has not been verified.\nAll-day p
+ laceholder: keynote time pending.\nOfficial source: https://www.ces.tech/p
+ ress-releases/c-space-keynote-to-feature-strauss-zelnick-chairman-and-ceo-
+ of-take-two-interactive-and-gaming-industry-entrepreneur-geoff-keighley
+LOCATION:Mariposa Ballroom\, ARIA\, Las Vegas
+URL:https://www.ces.tech/press-releases/c-space-keynote-to-feature-strauss-
+ zelnick-chairman-and-ceo-of-take-two-interactive-and-gaming-industry-entre
+ preneur-geoff-keighley
+STATUS:CONFIRMED
+DTSTAMP:20261206T142353Z
+LAST-MODIFIED:20261206T142353Z
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tropical-on-rails-2027@upcoming-keynotes
+SUMMARY:Tropical on Rails
+DTSTART;VALUE=DATE:20270318
+DTEND;VALUE=DATE:20270320
+DESCRIPTION:Ruby and Rails keynotes across Latin American communities.\nIni
+ tial keynote speakers announced\; individual dates and times pending.\nAtt
+ endance: In person\nPhysical venue confirmed\; a live online attendance op
+ tion has not been verified.\nConference dates\; see the event for individu
+ al keynote times.\nOfficial source: https://www.tropicalonrails.com/en/202
+ 7
+LOCATION:Auditório Pullman\, São Paulo\, Brazil
+URL:https://www.tropicalonrails.com/en/2027
+STATUS:CONFIRMED
+DTSTAMP:20261206T142353Z
+LAST-MODIFIED:20261206T142353Z
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
 UID:twilio-signal-main-2027@upcoming-keynotes
 SUMMARY:SIGNAL · Main keynote
 DTSTART;VALUE=DATE:20270413
@@ -2375,6 +3324,24 @@ LAST-MODIFIED:20261117T193810Z
 SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
+UID:wordcamp-asia-2027@upcoming-keynotes
+SUMMARY:WordCamp Asia · Conference
+DTSTART;VALUE=DATE:20270410
+DTEND;VALUE=DATE:20270412
+DESCRIPTION:WordPress community conference\; keynote schedule pending.\nCon
+ ference April 10–11\; April 9 is Contributor Day. Prior-year livestream 
+ statistics do not confirm 2027 live online attendance.\nAttendance: In per
+ son\nPhysical venue confirmed\; a live online attendance option has not be
+ en verified.\nConference dates\; see the event for individual keynote time
+ s.\nOfficial source: https://asia.wordcamp.org/2027/
+LOCATION:Penang Waterfront Convention Centre\, Malaysia
+URL:https://asia.wordcamp.org/2027/
+STATUS:CONFIRMED
+DTSTAMP:20261206T142353Z
+LAST-MODIFIED:20261206T142353Z
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
 UID:wordcamp-europe-2027@upcoming-keynotes
 SUMMARY:WordCamp Europe
 DTSTART;VALUE=DATE:20270527
@@ -2407,6 +3374,41 @@ URL:https://www.workday.com/en-us/company/latest/events-webinars/events.htm
 STATUS:CONFIRMED
 DTSTAMP:20261117T193810Z
 LAST-MODIFIED:20261117T193810Z
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:workday-rising-emea-2027@upcoming-keynotes
+SUMMARY:Workday Rising · EMEA
+DTSTART;VALUE=DATE:20271116
+DTEND;VALUE=DATE:20271119
+DESCRIPTION:Workday’s regional enterprise technology conference.\nSave-th
+ e-date is for 2027\; speakers and replay content still displayed on the pa
+ ge belong to 2026.\nAttendance: In person\nPhysical venue confirmed\; a li
+ ve online attendance option has not been verified.\nConference dates\; see
+  the event for individual keynote times.\nOfficial source: https://rising.
+ workday.com/emea.html
+LOCATION:Barcelona\, Spain
+URL:https://rising.workday.com/emea.html
+STATUS:CONFIRMED
+DTSTAMP:20261206T142353Z
+LAST-MODIFIED:20261206T142353Z
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:workday-rising-us-2027@upcoming-keynotes
+SUMMARY:Workday Rising · US
+DTSTART;VALUE=DATE:20270927
+DTEND;VALUE=DATE:20271001
+DESCRIPTION:Workday’s enterprise technology conference\; keynote agenda p
+ ending.\nAttendance: In person and online\nOfficial FAQ explicitly confirm
+ s San Diego and online attendance.\nConference dates\; see the event for i
+ ndividual keynote times.\nOfficial source: https://rising.workday.com/us/f
+ aq.html
+LOCATION:San Diego\, California + online
+URL:https://rising.workday.com/us/faq.html
+STATUS:CONFIRMED
+DTSTAMP:20261206T142353Z
+LAST-MODIFIED:20261206T142353Z
 SEQUENCE:0
 END:VEVENT
 END:VCALENDAR
